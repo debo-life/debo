@@ -1,0 +1,20 @@
+{
+  "name": "@debo/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@debo/db": "workspace:*",
+    "@debo/types": "workspace:*",
+    "@debo/memory": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

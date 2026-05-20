@@ -1,0 +1,40 @@
+{
+  "name": "@debo/app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@debo/db": "workspace:*",
+    "@debo/types": "workspace:*",
+    "@debo/config": "workspace:*",
+    "@debo/storage": "workspace:*",
+    "@debo/memory": "workspace:*",
+    "@debo/ai": "workspace:*",
+    "@debo/ui": "workspace:*",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "postcss": "^8.5.0",
+    "clsx": "^2.1.0",
+    "lucide-react": "^0.468.0",
+    "zod": "^3.23.0",
+    "nanoid": "^5.0.0",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/node": "^22.0.0",
+    "@types/bun": "^1.3.14",
+    "typescript": "^5.7.0"
+  }
+}

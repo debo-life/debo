@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "incremental": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "paths": {
+      "@debo/db": ["./packages/db/src/index.ts"],
+      "@debo/types": ["./packages/types/src/index.ts"],
+      "@debo/config": ["./packages/config/src/index.ts"],
+      "@debo/storage": ["./packages/storage/src/index.ts"],
+      "@debo/ui": ["./packages/ui/src/index.ts"],
+      "@debo/memory": ["./packages/memory/src/index.ts"],
+      "@debo/ai": ["./packages/ai/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "dist", ".next"]
+}
